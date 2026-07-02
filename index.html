@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1 id="greeting">Good Morning</h1>
+
+            <div class="name-box">
+                <input type="text" id="nameInput" placeholder="Enter your name">
+                <button id="saveName">Save</button>
+            </div>
+
+            <h2 id="username"></h2>
+
+            <p id="date"></p>
+            <p id="clock"></p>
+
+            <button id="themeBtn">🌙 Dark Mode</button>
+        </header>
+
+        <hr>
+
+        <!-- ================= TO DO ================= -->
+
+        <section>
+
+            <h2>To-Do List</h2>
+
+            <div class="todo-input">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Add new task">
+
+                <button id="addTask">
+                    Add
+                </button>
+
+            </div>
+
+            <ul id="taskList"></ul>
+
+        </section>
+
+        <hr>
+
+        <!-- ================= TIMER ================= -->
+
+        <section>
+
+            <h2>Focus Timer</h2>
+
+            <h1 id="timer">25:00</h1>
+
+            <div class="timer-btn">
+
+                <button id="startTimer">
+                    Start
+                </button>
+
+                <button id="stopTimer">
+                    Stop
+                </button>
+
+                <button id="resetTimer">
+                    Reset
+                </button>
+
+            </div>
+
+        </section>
+
+        <hr>
+
+        <!-- ================= LINKS ================= -->
+
+        <section>
+
+            <h2>Quick Links</h2>
+
+            <div class="link-input">
+
+                <input
+                    type="text"
+                    id="linkName"
+                    placeholder="Website Name">
+
+                <input
+                    type="url"
+                    id="linkUrl"
+                    placeholder="https://">
+
+                <button id="addLink">
+                    Add Link
+                </button>
+
+            </div>
+
+            <ul id="linkList"></ul>
+
+        </section>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

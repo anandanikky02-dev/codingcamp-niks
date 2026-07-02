@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    color: #222;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.container {
+    width: 700px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+header{
+    text-align:center;
+}
+
+header h1{
+    margin-bottom:10px;
+}
+
+header h2{
+    margin-top:10px;
+}
+
+p{
+    margin-top:5px;
+}
+
+hr{
+    margin:25px 0;
+}
+
+section h2{
+    margin-bottom:15px;
+}
+
+input{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    background:#007bff;
+    color:white;
+}
+
+button:hover{
+    opacity:.9;
+}
+
+.todo-input,
+.link-input,
+.name-box{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.todo-input input,
+.name-box input{
+    flex:1;
+}
+
+.link-input input{
+    flex:1;
+}
+
+ul{
+    list-style:none;
+}
+
+li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#f7f7f7;
+    padding:10px;
+    margin-bottom:10px;
+    border-radius:5px;
+}
+
+.task-text{
+    flex:1;
+    margin-left:10px;
+}
+
+.done{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.timer-btn{
+    margin-top:15px;
+    display:flex;
+    gap:10px;
+}
+
+#timer{
+    font-size:48px;
+    text-align:center;
+}
+
+.actions button{
+    margin-left:5px;
+}
+
+.dark{
+    background:#222;
+    color:white;
+}
+
+.dark .container{
+    background:#333;
+}
+
+.dark input{
+    background:#555;
+    color:white;
+    border:1px solid #777;
+}
+
+.dark li{
+    background:#444;
+}
+
+.dark button{
+    background:#28a745;
+}
+
+@media(max-width:768px){
+
+.container{
+    width:100%;
+}
+
+.todo-input,
+.link-input,
+.name-box{
+    flex-direction:column;
+}
+
+.timer-btn{
+    flex-direction:column;
+}
+
+}
